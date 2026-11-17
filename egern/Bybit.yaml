@@ -1,0 +1,15 @@
+# Bybit dedicated domain rules
+# Updated: 2026-11-17
+# Official API/regional domains plus first-party asset domain.
+# No shared CDN IP ranges, third-party verification or payment domains.
+domain_suffix_set:
+  - bybit.com
+  - bytick.com
+  - bybitglobal.com
+  - bycsi.com
+  - bybit.nl
+  - bybit.tr
+  - bybit.kz
+  - bybitgeorgia.ge
+  - bybit.ae
+  - bybit.eu
