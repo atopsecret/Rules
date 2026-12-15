@@ -3,6 +3,7 @@ IP-CIDR,95.169.10.118/32,no-resolve
 IP-CIDR,64.110.101.250/32,no-resolve
 IP-CIDR,129.225.180.222/32,no-resolve
 IP-CIDR,39.98.65.127/32,no-resolve
+IP-CIDR,3.133.159.223/32,no-resolve
 
 # 私人域名
 DOMAIN-SUFFIX,seewarm.com
